@@ -1,0 +1,28 @@
+WarTech Reforged dev121 — recording-based small-arms sound design
+
+The Free Firearm Sound Library — CC0 1.0
+Recorded by Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney.
+https://opengameart.org/content/the-free-firearm-sound-library
+Selected original files: AR-15/D_24P.wav, AK-47/C_28P.wav.
+Download mirror: https://github.com/petroulacl/fps-asset-kit
+
+Gun reload sounds — CC0 1.0 — SpringySpringo
+https://opengameart.org/content/gun-reload-sounds
+Recorded airsoft mechanisms: assaultriflereload1_0.wav, gunreload1.wav.
+
+Equipment Clicks II — CC0 1.0 — LFA
+https://opengameart.org/content/equipment-clicks-ii
+Original file: equipmentclicks.wav.
+
+WarTech edits: excerpts, mono downmix, 48 kHz resampling, filtering, transient
+levelling, fades, independent game distance/tail layers and Vorbis encoding.
+AK-74M uses edited AR-15 recordings; RPK uses edited AK-47 recordings.
+These are designed game sounds, not recordings of the exact depicted models.
+Creators do not endorse this project. No Superb Warfare audio is included.
+
+Reproducible edits: tools/prepare_fps_audio_dev121.py.
+Per-file provenance: artwork/infantry/audio_dev121/AUDIO_PROVENANCE.json.
+
+Cloth moving.wav — CC0 1.0 — wintuh
+https://freesound.org/people/wintuh/sounds/471852/
+Edited excerpt from public HQ MP3 preview, decoded to PCM before processing.

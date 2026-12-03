@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "version": "2.1.0-garrison-dev148",
+  "date": "2026-12-03",
+  "jar": "WarTech-Reforged-1.12.2-NTM-CE-2.1.0-garrison-dev148.jar",
+  "jar_sha256": "72F2B2E7E9694D70B70EB663F600F56A8166429C11E936596F80626B00CF963E",
+  "unit": {
+    "tests": 709,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "native": {
+    "combined": 20,
+    "combined-restart": 17,
+    "base": 27,
+    "base-restart": 10
+  },
+  "ui": {
+    "complete": true,
+    "frames": 14,
+    "gl_errors": 0
+  },
+  "connected_mp": {
+    "cases": 213,
+    "clients": 2,
+    "server_restarted": true,
+    "server_tick_p95_ms": 13.3564
+  },
+  "crash_reports": 0
+}

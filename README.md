@@ -1,5 +1,24 @@
 # WarTech Reforged
 
+## 2.1.0 — Infantry & Garrisons (experimental dev148)
+
+The infantry update adds recruitable soldiers, specialists, training and ranks,
+commandable squads, modular military bases, warehouse supply routes, troop
+transport, and eight infantry weapons. The in-game Field Handbook covers getting
+started. **G** opens field orders and **F8** opens the WarTech menu.
+
+Обновление добавляет гарнизоны, обучение и звания, приказы отделениям, модульные
+базы, поставки между складами, перевозку пехоты и восемь образцов оружия.
+
+Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**,
+**MixinBooter 10.7**, Java 8. Back up your world and install the same
+**2.1.0-garrison-dev148** JAR on the server and clients.
+
+- [Download / Скачать](https://github.com/KilledReality/WarTech-Reforged/releases/tag/v2.1.0-garrison-dev148)
+- [Руководство RU](docs/garrison/GUIDE.ru.md) · [Player guide EN](docs/garrison/GUIDE.en.md)
+- [Изменения RU](docs/garrison/CHANGELOG.ru.md) · [Changelog EN](docs/garrison/CHANGELOG.en.md)
+- [Проверки / Validation](docs/garrison/VALIDATION.md) · [Audio credits](docs/garrison/AUDIO_CREDITS.txt)
+
 ## 2.0.0 — Combined Operations (experimental)
 
 Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**,
@@ -31,7 +50,7 @@ Yars is disabled. Supply tasks do not provide automatic delivery; cabins are sim
 Earlier 1.7.10 and Extended builds remain in [GitHub releases](https://github.com/KilledReality/WarTech-Reforged/releases).
 They are separate compatibility lines; 2.0.0 does not update or replace their dependencies.
 
-## Source build / Сборка исходников
+## 2.0.0 source build / Сборка исходников 2.0.0
 
 From `1.12.2/WarTech-Reforged-1.12.2`, run `tools/build_release_2_0.ps1 -FlightQa`.
 Supply a Java 8 JDK with `-JavaHome`, the external CE JAR with `-NtmJar` and
