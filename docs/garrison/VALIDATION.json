@@ -1,9 +1,9 @@
 {
   "complete": true,
-  "version": "2.1.0-garrison-dev156",
-  "date": "2026-12-22",
-  "jar": "WarTech-Reforged-1.12.2-NTM-CE-2.1.0-garrison-dev156.jar",
-  "jar_sha256": "68BC545966845861B91F047825B6136D2CD5FA4BF76DB015E21238E9B18E39DD",
+  "version": "2.1.0-garrison-dev157",
+  "date": "2026-12-23",
+  "jar": "WarTech-Reforged-1.12.2-NTM-CE-2.1.0-garrison-dev157.jar",
+  "jar_sha256": "3FF6A42E55ACD7541AF25E64F937280D0C3A0B1B4D93D33E1F9C6A9BF9B4A7A9",
   "unit": {
     "tests": 714,
     "failures": 0,
@@ -12,31 +12,30 @@
   },
   "native": {
     "carrier/combined": 25,
-    "carrier/combined-restart": 18,
-    "recovery/combined": 12,
-    "recovery/combined-restart": 4,
-    "supply/combined": 13,
-    "supply/combined-restart": 8
+    "carrier/combined-restart": 18
   },
   "connected_mp": {
-    "cases": 221,
+    "cases": 339,
     "clients": 2,
-    "server_restarted": true
-  },
-  "world_upgrade_from_public_dev148": {
-    "base": {
-      "dev148_checks": 27,
-      "dev156_checks_in_same_world": 10
-    },
-    "transport": {
-      "dev148_checks": 20,
-      "dev156_checks_in_same_world": 17
+    "suites": {
+      "clicks": 52,
+      "iff": 196,
+      "ground": 25,
+      "tank": 31,
+      "crew": 35
     }
   },
-  "dev148_client_refused": true,
-  "crash_reports": 0,
-  "large_modpack_server": {
-    "forge_mods_loaded": 78,
-    "checks": 16
-  }
+  "seat_click_bug_reproduced_on_dev156": true,
+  "world_upgrade_from_public_dev156": {
+    "supply": {
+      "dev156_checks": 13,
+      "dev157_checks_in_same_world": 8
+    },
+    "recovery": {
+      "dev156_checks": 12,
+      "dev157_checks_in_same_world": 4
+    }
+  },
+  "dev156_client_refused": true,
+  "crash_reports": 0
 }

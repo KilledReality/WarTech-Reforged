@@ -1,15 +1,13 @@
-# WarTech Reforged 2.1.0 — Armour & Logistics
+# WarTech Reforged 2.1.0 — dev157 fix
 
-Your infantry gets armour, and your bases get a real supply line.
+**Left-clicking in a vehicle no longer kicks you out of your world.** The vehicle camera could aim at your own character, so the click counted as an attack on yourself and the server closed the connection. It affected drivers and passengers in singleplayer and multiplayer. Thanks for the report!
 
-**Five new vehicles:** an 8×8 carrier, a tracked IFV, the Bastion heavy tank, a supply truck and a recovery truck. Combat vehicles have separate driver and gunner seats, and the tank can lose a track. Everything is made on a regular crafting table.
+The attack action bound to a key and the drone camera are covered too. Gunner fire and attacks on foot work as before.
 
-**NPCs do the hauling.** Drivers move cargo between stockpiles and tow damaged vehicles home. Mechanics repair them at the base with kits from storage.
+**Update the JAR on the server and every client.** A dev156 client cannot join a new server. Back up your world first.
 
-**Vehicles in operations.** Give a vehicle a route or a position in the planning terminal and link it to infantry, aircraft and artillery. For now, a player gunner does the shooting.
+**Can't find MixinBooter 10.7?** It is on CurseForge among the older files: <https://www.curseforge.com/minecraft/mc-mods/mixin-booter/files/7049694>
 
-**HIMARS team binding is fixed.** Shift+RMB with the IFF Configurator hands placed equipment to your team. It works on every vehicle, aircraft, UAV, radar and launcher. Thanks for the report!
+Minecraft 1.12.2 / Forge 14.23.5.2860 / NTM Community Edition 2.6.1.0 / MixinBooter 10.7 / Java 8. Experimental build.
 
-Minecraft 1.12.2 / Forge 14.23.5.2860 / NTM Community Edition 2.6.1.0 / MixinBooter 10.7 / Java 8. Experimental dev156 build. Back up your world and update the JAR on the server and every client. A dev148 client cannot join a new server.
-
-[Download and RU/EN guides](https://github.com/KilledReality/WarTech-Reforged/releases/tag/v2.1.0-garrison-dev156)
+[Download and RU/EN guides](https://github.com/KilledReality/WarTech-Reforged/releases/tag/v2.1.0-garrison-dev157)

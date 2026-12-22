@@ -1,6 +1,6 @@
 # WarTech Reforged 2.1.0 — Garrisons, Infantry & Vehicles
 
-This guide covers the experimental **2.1.0-garrison-dev156** build. It requires Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**, **MixinBooter 10.7**, and Java 8. Install one WarTech JAR and use the same build on the server and every client. Back up your world before updating. Install dependencies separately.
+This guide covers the experimental **2.1.0-garrison-dev157** build. It requires Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**, [**MixinBooter 10.7**](https://www.curseforge.com/minecraft/mc-mods/mixin-booter/files/7049694), and Java 8. Install one WarTech JAR and use the same build on the server and every client. Back up your world before updating. Install dependencies separately.
 
 ## Your first squad
 
@@ -100,6 +100,6 @@ Check ammunition compatibility in JEI. Survival weapons are crafted empty. The R
 
 ## Validation scope
 
-Isolated Survival scenarios, saved-state recovery, a world continued from public dev148 on dev156, two-client sessions and a dedicated server with a large modpack were tested. Long campaigns, heavy load with many players and migration of a user's 2.0.0 world remain untested. NPC work depends on loaded areas. Vehicles require a prepared route and storekeepers require a walkable path.
+Isolated Survival scenarios, saved-state recovery, worlds continued from the public dev148 and dev156 builds, two-client sessions and a dedicated server with a large modpack were tested. Long campaigns, heavy load with many players and migration of a user's 2.0.0 world remain untested. NPC work depends on loaded areas. Vehicles require a prepared route and storekeepers require a walkable path.
 
 [Changelog](CHANGELOG.en.md) · [Validation](VALIDATION.md) · [Русское руководство](GUIDE.ru.md)

@@ -1,8 +1,16 @@
 # WarTech Reforged 2.1.0 — changelog
 
-Experimental build **2.1.0-garrison-dev156** for Minecraft 1.12.2 and HBM NTM Community Edition 2.6.1.0.
+Experimental build **2.1.0-garrison-dev157** for Minecraft 1.12.2 and HBM NTM Community Edition 2.6.1.0.
 
-# New since dev148
+# New in dev157
+
+- **Fixed: left-clicking in a vehicle disconnected you from the world.** The vehicle camera could aim at your own character, so the click counted as an attack on yourself and the server closed the connection. It affected drivers and passengers in singleplayer and multiplayer.
+- The same protection covers the attack action bound to a keyboard key and the drone camera.
+- Gunner fire, item use and attacks on foot work as before.
+
+Update the JAR on the server and on every client. A dev156 client cannot join a dev157 server.
+
+# New in dev156 since dev148
 
 ## New vehicles
 
@@ -28,7 +36,7 @@ Experimental build **2.1.0-garrison-dev156** for Minecraft 1.12.2 and HBM NTM Co
 
 ## Updating from dev148
 
-Back up your world and replace the JAR on the server and on every client. A dev148 client cannot join a 2.1.0-garrison-dev156 server.
+Back up your world and replace the JAR on the server and on every client. Clients with an older build cannot join a 2.1.0-garrison-dev157 server.
 
 # Included since dev148 (changes since 2.0.0)
 

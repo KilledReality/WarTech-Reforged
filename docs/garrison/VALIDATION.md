@@ -1,25 +1,29 @@
-# Validation / Проверки — 2.1.0-garrison-dev156
+# Validation / Проверки — 2.1.0-garrison-dev157
 
 Tested runtime SHA-256:
-`68BC545966845861B91F047825B6136D2CD5FA4BF76DB015E21238E9B18E39DD`
+`3FF6A42E55ACD7541AF25E64F937280D0C3A0B1B4D93D33E1F9C6A9BF9B4A7A9`
 
 | Suite / Проверка | Passed / Пройдено |
 | --- | ---: |
 | Gradle unit tests / Модульные тесты | 714 |
-| Forge server: carriers and transport, with restart / БТР и перевозка, с перезапуском | 43 |
-| Forge server: recovery and repair, with restart / Эвакуация и ремонт, с перезапуском | 16 |
-| Forge server: truck supply trips, with restart / Рейсы снабжения, с перезапуском | 21 |
+| Two clients: clicks in vehicles / Два клиента: клики в технике | 52 |
 | Two clients: IFF binding, with server restart / Два клиента: привязка IFF, с перезапуском сервера | 196 |
+| Two clients: IFV and carrier crews / Два клиента: экипажи БМП и БТР | 35 |
+| Two clients: Bastion tank / Два клиента: танк «Бастион» | 31 |
 | Two clients: vehicles in operations / Два клиента: техника в операциях | 25 |
-| World from public dev148 continued on dev156 / Мир с публичной dev148 на dev156 | 27 |
-| Recovery scenario on a server with 78 loaded mods / Эвакуация на сервере с 78 модами | 16 |
+| Forge server: carriers and transport, with restart / БТР и перевозка, с перезапуском | 43 |
+| Worlds from public dev156 continued on dev157 / Миры с публичной dev156 на dev157 | 37 |
 
-The final runs produced no crash reports from the released JAR. IFF checks cover every vehicle, aircraft and UAV type, a relay, a mast, Patriot and the strategic radar. They include the owner, an enemy, a teammate, an operator, a crewed vehicle and the saved result after a restart. The upgrade check starts a construction order, a supply route and a troop transport on the public dev148 JAR, stops the server and completes them on dev156. A dev148 client is refused by a dev156 server.
+The click scenario sends mouse and keyboard events through the normal Minecraft input path. On dev156 the first left click of a truck driver ends with `Attempting to attack an invalid entity`. On dev157 the crosshair rested on the player six times and the connection held. The scenario covers the drivers of a supply truck, HIMARS, carrier and tank, the tank gunner, first and third person views, and a regular attack on foot. A dev156 client is refused by a dev157 server. The final runs produced no crash reports.
 
-В финальных прогонах выпускаемый JAR не создал отчётов о вылетах. Проверка IFF охватывает все типы машин, самолётов и БПЛА, реле, мачту, Patriot и стратегический радар. Проверены владелец, противник, союзник, оператор, машина с экипажем и сохранение привязки после перезапуска. В проверке обновления стройка, поставка и перевозка начаты на публичной dev148, а после остановки сервера завершены на dev156. Клиент dev148 на сервер dev156 не допускается.
+Сценарий кликов передаёт события мыши и клавиатуры обычным путём ввода Minecraft. На dev156 первый левый клик водителя грузовика заканчивается отключением `Attempting to attack an invalid entity`. На dev157 прицел шесть раз попадал на самого игрока, и связь сохранялась. Проверены водители грузовика снабжения, HIMARS, БТР и танка, наводчик танка, виды от первого и третьего лица и обычный удар пешком. Клиент dev156 на сервер dev157 не допускается. В финальных прогонах отчётов о вылетах нет.
 
-Not tested: long Survival campaigns, heavy load with many players, migration of a user's 2.0.0 world, and the busy refusal of the IFF Configurator for launches, flights and base tasks (a crewed vehicle was tested).
+Server code did not change since dev156. The upgrade from dev148 and a server with 78 loaded mods were checked on [dev156](https://github.com/KilledReality/WarTech-Reforged/blob/v2.1.0-garrison-dev156/docs/garrison/VALIDATION.md).
 
-Не проверялись: длительное выживание, большая нагрузка с многими игроками, миграция пользовательского мира с 2.0.0 и отказ IFF-конфигуратора «занято» для пуска, полёта и заданий базы (проверена машина с экипажем).
+Серверный код после dev156 не менялся. Обновление с dev148 и сервер с 78 модами проверены на [dev156](https://github.com/KilledReality/WarTech-Reforged/blob/v2.1.0-garrison-dev156/docs/garrison/VALIDATION.md).
+
+Not tested: clicks from passenger seats and through the drone camera, long Survival campaigns, heavy load with many players, and migration of a user's 2.0.0 world.
+
+Не проверялись: клики с пассажирских мест и через камеру дрона, длительное выживание, большая нагрузка с многими игроками и миграция пользовательского мира с 2.0.0.
 
 [Machine-readable report / Отчёт JSON](VALIDATION.json)

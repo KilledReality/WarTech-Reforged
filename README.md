@@ -65,7 +65,7 @@ the whole operation from one headquarters.
 | Minecraft | 1.12.2 |
 | Forge | 14.23.5.2860 |
 | HBM NTM | Community Edition 2.6.1.0 |
-| MixinBooter | 10.7 |
+| MixinBooter | [10.7](https://www.curseforge.com/minecraft/mc-mods/mixin-booter/files/7049694) |
 | Java | 8 |
 
 1. Install the dependencies above. They are not included in the download.
@@ -149,7 +149,7 @@ and heavy load with many players have not been verified yet.
 
 ## Установка
 
-Нужны Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**, **MixinBooter 10.7** и Java 8. Зависимости в архив не входят, установите их отдельно.
+Нужны Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**, [**MixinBooter 10.7**](https://www.curseforge.com/minecraft/mc-mods/mixin-booter/files/7049694) и Java 8. Зависимости в архив не входят, установите их отдельно.
 
 1. Положите в `mods` один JAR WarTech Reforged из [последнего релиза](https://github.com/KilledReality/WarTech-Reforged/releases/latest).
 2. Используйте один и тот же JAR на сервере и у всех игроков.
