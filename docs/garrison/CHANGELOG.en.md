@@ -1,6 +1,36 @@
-# WarTech Reforged 2.1.0 — changes since 2.0.0
+# WarTech Reforged 2.1.0 — changelog
 
-Experimental build **2.1.0-garrison-dev148** for Minecraft 1.12.2 and HBM NTM Community Edition 2.6.1.0.
+Experimental build **2.1.0-garrison-dev156** for Minecraft 1.12.2 and HBM NTM Community Edition 2.6.1.0.
+
+# New since dev148
+
+## New vehicles
+
+- **8×8 Armoured Carrier.** Driver, gunner and six soldiers. A turret firing 7.62 rounds and a working rear ramp.
+- **Tracked IFV.** Driver, gunner and six soldiers. A 30 mm gun with moving tracks, turret and ramp.
+- **Bastion heavy tank.** Driver and gunner seats, tank shells, and a sight with a reload bar. Each track has its own condition. A broken track stops the tank, while the turret keeps working as long as it has power.
+- **6×6 Supply Truck.** Nine cargo slots, with panel buttons to exchange items with a linked stockpile.
+- **6×6 Recovery Truck.** Tows empty allied vehicles by cable and repairs them with kits.
+- Kits for all five vehicles, and the tank shells, are made on a regular crafting table.
+
+## Work for NPCs
+
+- **Supply trips.** An NPC driver loads a truck at one stockpile, follows waypoints and unloads at another. Items are real and the source reserve is respected.
+- **Recovery orders.** A driver collects a marked damaged vehicle and brings it to the base repair bay. A mechanic restores it using repair kits from the stockpile.
+- **Ground vehicles in operations.** The tank, IFV, carrier, supply truck and recovery truck now appear in the planning terminal. Give an NPC driver a route or a hold position step and link it to infantry, aircraft and artillery. A player gunner does the shooting.
+- The carrier and IFV move squads alongside command trucks. Soldiers ordered to follow you can board and dismount with panel buttons.
+
+## Fixes
+
+- **The IFF Configurator now binds placed equipment.** Shift+RMB on a HIMARS or any other vehicle, aircraft or UAV assigns it to your current team. Previously it opened the vehicle panel. The same works for radars, launchers, communication masts and siren relays.
+- Equipment placed before you joined a team can now be handed to the team without rebuilding it.
+- Fixed loading of NPC passengers when a vehicle is saved on a chunk border.
+
+## Updating from dev148
+
+Back up your world and replace the JAR on the server and on every client. A dev148 client cannot join a 2.1.0-garrison-dev156 server.
+
+# Included since dev148 (changes since 2.0.0)
 
 ## Infantry and command
 

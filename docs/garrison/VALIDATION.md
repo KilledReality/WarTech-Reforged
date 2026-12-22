@@ -1,20 +1,25 @@
-# Validation / Проверки — 2.1.0-garrison-dev148
+# Validation / Проверки — 2.1.0-garrison-dev156
 
 Tested runtime SHA-256:
-`72F2B2E7E9694D70B70EB663F600F56A8166429C11E936596F80626B00CF963E`
+`68BC545966845861B91F047825B6136D2CD5FA4BF76DB015E21238E9B18E39DD`
 
 | Suite / Проверка | Passed / Пройдено |
 | --- | ---: |
-| Gradle unit tests / Модульные тесты | 709 |
-| Forge transport before and after restart / Перевозка и перезапуск | 37 |
-| Forge base, construction, delivery, and restart / База, стройка и поставки | 37 |
-| RU/EN client UI frames / Кадры интерфейса | 14 |
-| Two real clients and dedicated-server restart / Два клиента и перезапуск сервера | 213 |
+| Gradle unit tests / Модульные тесты | 714 |
+| Forge server: carriers and transport, with restart / БТР и перевозка, с перезапуском | 43 |
+| Forge server: recovery and repair, with restart / Эвакуация и ремонт, с перезапуском | 16 |
+| Forge server: truck supply trips, with restart / Рейсы снабжения, с перезапуском | 21 |
+| Two clients: IFF binding, with server restart / Два клиента: привязка IFF, с перезапуском сервера | 196 |
+| Two clients: vehicles in operations / Два клиента: техника в операциях | 25 |
+| World from public dev148 continued on dev156 / Мир с публичной dev148 на dev156 | 27 |
+| Recovery scenario on a server with 78 loaded mods / Эвакуация на сервере с 78 модами | 16 |
 
-Final runs produced zero crash reports and zero OpenGL errors in the 14 UI captures. Tested cases include wrong-height transport stops, cancellation with unloaded passengers, driver loss across restart, a warehouse item filter and reserve, route invalidation with physical cargo retained, and construction resuming from saved supplies. Multiplayer checks cover commands, access rights, supplies, and restored garrison state over TCP.
+The final runs produced no crash reports from the released JAR. IFF checks cover every vehicle, aircraft and UAV type, a relay, a mast, Patriot and the strategic radar. They include the owner, an enemy, a teammate, an operator, a crewed vehicle and the saved result after a restart. The upgrade check starts a construction order, a supply route and a troop transport on the public dev148 JAR, stops the server and completes them on dev156. A dev148 client is refused by a dev156 server.
 
-В финальных прогонах не было отчётов о вылетах и ошибок OpenGL на 14 кадрах. Проверены остановки разной высоты, отмена рейса с выгруженными участниками, сохранение гибели водителя, фильтр и остаток на складе, сохранность груза при смене связи и продолжение оплаченной стройки. По сети проверены приказы, права, снабжение и состояние гарнизона после перезапуска.
+В финальных прогонах выпускаемый JAR не создал отчётов о вылетах. Проверка IFF охватывает все типы машин, самолётов и БПЛА, реле, мачту, Patriot и стратегический радар. Проверены владелец, противник, союзник, оператор, машина с экипажем и сохранение привязки после перезапуска. В проверке обновления стройка, поставка и перевозка начаты на публичной dev148, а после остановки сервера завершены на dev156. Клиент dev148 на сервер dev156 не допускается.
 
-Long Survival campaigns, full modpack load and migration of a user world from public 2.0.0 remain unverified. Длительное выживание, полная нагрузка модпака и миграция пользовательского мира с 2.0.0 остаются за пределами этих прогонов.
+Not tested: long Survival campaigns, heavy load with many players, migration of a user's 2.0.0 world, and the busy refusal of the IFF Configurator for launches, flights and base tasks (a crewed vehicle was tested).
+
+Не проверялись: длительное выживание, большая нагрузка с многими игроками, миграция пользовательского мира с 2.0.0 и отказ IFF-конфигуратора «занято» для пуска, полёта и заданий базы (проверена машина с экипажем).
 
 [Machine-readable report / Отчёт JSON](VALIDATION.json)

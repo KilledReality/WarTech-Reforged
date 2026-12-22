@@ -388,3 +388,30 @@ and original game integration do not replace source-asset conditions.
 
 New model packages are not represented as public-domain or universally MIT.
 The source downloads and editable BLEND files are not bundled with the mod release.
+
+## Ground vehicles added in 2.1.0-garrison-dev156
+
+All four models below are by **vinish.dev**, licensed under Creative Commons
+Attribution 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The author does not endorse this project.
+
+### 8x8 Armoured Carrier
+
+- Source: https://vinish.dev/free-3d-models/military-vehicles
+- Changes: converted to WarTech's rigid model format, rescaled for Minecraft,
+  separated the rear ramp, added a recessed cargo opening and animated wheels and ramp.
+
+### 6x6 Cargo Truck and Recovery Wrecker 6x6
+
+- Source: https://vinish.dev/free-3d-models/
+- Source files: https://models.vinish.dev/military/cargo-truck-6x6.glb,
+  https://vinish-models.pages.dev/military-trucks-and-4x4s/recovery-wrecker-6x6.glb
+- Changes: converted to a custom mesh and scene format, adapted scale, separated the
+  wrecker wheels and stowed hook, added runtime wheel and tow cable animation.
+
+### Tracked Infantry Fighting Vehicle
+
+- Source: https://vinish.dev/free-3d-models/armored-vehicles#tracked-ifv
+- Changes: separate turret, gun and rear ramp, animated tread belts, size and pose calibration.
+
+The same notices are included in the JAR under `assets/wartecmod/models/modern_animated/`.

@@ -1,6 +1,6 @@
-# WarTech Reforged 2.1.0 — Infantry & Garrisons
+# WarTech Reforged 2.1.0 — Garrisons, Infantry & Vehicles
 
-This guide covers the experimental **2.1.0-garrison-dev148** build. It requires Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**, **MixinBooter 10.7**, and Java 8. Install one WarTech JAR and use the same build on the server and every client. Back up your world before updating. Install dependencies separately.
+This guide covers the experimental **2.1.0-garrison-dev156** build. It requires Minecraft **1.12.2**, Forge **14.23.5.2860**, HBM NTM **Community Edition 2.6.1.0**, **MixinBooter 10.7**, and Java 8. Install one WarTech JAR and use the same build on the server and every client. Back up your world before updating. Install dependencies separately.
 
 ## Your first squad
 
@@ -30,9 +30,56 @@ Infantry supports defend, advance, cover, escort, and withdraw orders. A squad h
 
 ## Transport
 
-Prepare a driveable route, an appropriate stop elevation, room to dismount, power, and a separate qualified driver per vehicle. In the tablet, select **Units → Other orders → Transport**, bind up to four friendly command trucks, then set the destination X Y Z. Each truck has six passenger seats and one driver seat. Use driver waypoints for more complicated routes.
+Prepare a driveable route, an appropriate stop elevation, room to dismount, power, and a separate qualified driver per vehicle. In the tablet, select **Units → Other orders → Transport**, bind up to four friendly vehicles, then set the destination X Y Z. Command trucks, 8×8 carriers and tracked IFVs all work. Each has six passenger seats and one driver seat. Use driver waypoints for more complicated routes.
 
 Once passengers have boarded, the trucks drive to the stop and unload them. Pausing brakes the vehicles. Cancelling begins safe unloading and handles members that load later. The manifest and driver losses persist across restarts. A wrong-height stop requires a route up or down to the requested level.
+
+## Ground vehicles
+
+Vehicle kits are made on a regular crafting table and listed in JEI. Right-click level, open ground to deploy one, open its panel and fit a battery. From inside, **V** opens the panel and **B** toggles the parking brake.
+
+| Vehicle | Recipe | Crew and cargo |
+| --- | --- | --- |
+| 6×6 Supply Truck | 6 iron blocks, glass pane, chest, redstone block | Driver, 9 cargo slots |
+| 6×6 Recovery Truck | 6 iron blocks, iron bars, piston, redstone block | Driver, tow cable, repair kit slot |
+| 8×8 Armoured Carrier | 6 iron blocks, iron bars, chest, redstone block | Driver, gunner, 6 soldiers |
+| Tracked IFV | 6 iron blocks, piston, hopper, redstone block | Driver, gunner, 6 soldiers |
+| Bastion heavy tank | 6 iron blocks, tracked IFV kit, dispenser, redstone block | Driver and gunner |
+
+**Gunnery.** The carrier uses 7.62 rounds, the IFV uses the 30 mm belt and the tank uses tank shells. An iron ingot, gunpowder and paper make four shells. Take the **Gunner** seat, aim with the mouse and left-click to fire. An amber reticle means the turret is still turning, power or ammunition is missing, or the ramp is open.
+
+**Infantry.** Order soldiers to follow you, open the ramp and press **Board infantry**. Close the ramp before driving or firing.
+
+**Tank tracks.** The panel shows their condition. A broken track stops the tank. Get out and right-click it with a repair kit, or assign a mechanic.
+
+**Towing by hand.** Park the recovery truck ahead of an empty allied vehicle, press **Attach cable** and drive forward. **Repair vehicle** uses one kit and restores up to 10% health.
+
+## Supply trips
+
+1. Link two bases under **Base → Links and supply** at the receiving base. Stockpiles can be up to 192 blocks apart.
+2. Park a charged, empty 6×6 within 10 blocks of the source stockpile. Select an available driver in the tablet and bind the truck with **Look at vehicle**.
+3. Add up to 16 road points with **Waypoint here**. The last must be within seven blocks of the receiving stockpile and level with it.
+4. In **Links and supply**, choose the cargo and reserve, then press **Dispatch supply truck**. Each dispatch is one trip.
+
+The truck waits if the road is blocked or the stockpile is full. Cancelling frees the driver and leaves the cargo in the truck.
+
+## Recovery and repair
+
+1. Open **Base → Recovery and repair**, stand on open ground within eight blocks of headquarters and press **Set bay here**. Assign a mechanic and put repair kits in the base stockpile.
+2. Park a charged recovery truck in the bay with its **rear facing the road** and bind it to a driver.
+3. Go to the damaged, empty vehicle and use **Mark vehicle in sight** under the additional orders. The range is up to 192 blocks.
+4. Add waypoints from the bay. Put the first behind the recovery truck and the last 6–9 blocks short of the vehicle, level with it.
+5. Press **Dispatch wrecker** at headquarters. The mechanic uses one kit per 10% health. Each base runs one recovery at a time.
+
+## Vehicles in operations
+
+Open **Operations** at the planning terminal, select a vehicle with an assigned driver and add a **Transit route** or **Hold position** step. Points can be up to 48 blocks apart, with up to 192 blocks in total and seven optional waypoints. The **After step completion** trigger links the step to infantry, aircraft or artillery. Pausing stops the vehicle. Cancelling frees it once the driver has dismounted. NPC crews do not fire on headquarters orders, so shooting needs a player in the gunner seat.
+
+## Team binding with the IFF Configurator
+
+Hold the **IFF Configurator** and press **Shift+RMB** on a vehicle, aircraft, UAV, radar, launcher, communication mast or siren relay. It joins your current team. A plain right-click opens the panel.
+
+You can bind unclaimed equipment and your own personal equipment placed before you joined a team. Only a server operator can move another team's equipment. Unload the crew, stop the vehicle and finish its task first.
 
 ## Weapons and crews
 
@@ -53,6 +100,6 @@ Check ammunition compatibility in JEI. Survival weapons are crafted empty. The R
 
 ## Validation scope
 
-Isolated Survival scenarios, saved-state recovery, and a two-client dedicated-server run were tested. Long campaigns, full modpack load, and migration of a user's 2.0.0 world remain open. NPC work depends on loaded areas. Trucks require a prepared route and warehouse deliveries require a walkable path.
+Isolated Survival scenarios, saved-state recovery, a world continued from public dev148 on dev156, two-client sessions and a dedicated server with a large modpack were tested. Long campaigns, heavy load with many players and migration of a user's 2.0.0 world remain untested. NPC work depends on loaded areas. Vehicles require a prepared route and storekeepers require a walkable path.
 
 [Changelog](CHANGELOG.en.md) · [Validation](VALIDATION.md) · [Русское руководство](GUIDE.ru.md)

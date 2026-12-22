@@ -1,13 +1,15 @@
-# WarTech Reforged 2.1.0 — Infantry & Garrisons
+# WarTech Reforged 2.1.0 — Armour & Logistics
 
-Recruit a squad, build its base, and keep it supplied in the field.
+Your infantry gets armour, and your bases get a real supply line.
 
-Soldiers now have specialties, training, skills and ranks. Set patrols and checkpoints, send medics or mechanics where they are needed, and give squads orders from a tablet or the field menu. Platoons and companies can split a shared order between their squads.
+**Five new vehicles:** an 8×8 carrier, a tracked IFV, the Bastion heavy tank, a supply truck and a recovery truck. Combat vehicles have separate driver and gunner seats, and the tank can lose a track. Everything is made on a regular crafting table.
 
-Build a modular base around a field HQ. Preview buildings in the world and let builders construct them from stock. Storekeepers move real supplies between bases, and squads ride in command trucks with NPC drivers.
+**NPCs do the hauling.** Drivers move cargo between stockpiles and tow damaged vehicles home. Mechanics repair them at the base with kits from storage.
 
-Eight infantry weapons bring new models, animations, sights, reloads and compatible fittings. The RPG-7 uses in-game explosions, and the Igla can lock onto supported WarTech aircraft and drones. The new Field Handbook takes you through your first recruitment, training and mission.
+**Vehicles in operations.** Give a vehicle a route or a position in the planning terminal and link it to infantry, aircraft and artillery. For now, a player gunner does the shooting.
 
-Minecraft 1.12.2 / Forge 14.23.5.2860 / NTM Community Edition 2.6.1.0 / MixinBooter 10.7 / Java 8. Experimental dev148 build. Back up your world and use the same build on both sides.
+**HIMARS team binding is fixed.** Shift+RMB with the IFF Configurator hands placed equipment to your team. It works on every vehicle, aircraft, UAV, radar and launcher. Thanks for the report!
 
-[Download and RU/EN guides](https://github.com/KilledReality/WarTech-Reforged/releases/tag/v2.1.0-garrison-dev148)
+Minecraft 1.12.2 / Forge 14.23.5.2860 / NTM Community Edition 2.6.1.0 / MixinBooter 10.7 / Java 8. Experimental dev156 build. Back up your world and update the JAR on the server and every client. A dev148 client cannot join a new server.
+
+[Download and RU/EN guides](https://github.com/KilledReality/WarTech-Reforged/releases/tag/v2.1.0-garrison-dev156)
