@@ -61,4 +61,4 @@ Back up your world and replace the JAR on the server and on every client. Client
 - RPG grenades can damage terrain. Igla locks onto supported WarTech aircraft and drones. Airbursts cover hits and failed interceptions, and downed modular UAVs can smoke, char, and explode on impact.
 - Added the bilingual 18-page Infantry Field Handbook, updated the recruitment and training costs, and shortened the training cycle.
 
-[Player guide](GUIDE.en.md) · [Validation](VALIDATION.md) · [Список изменений RU](CHANGELOG.ru.md)
+[Player guide](GUIDE.en.md) · [Список изменений RU](CHANGELOG.ru.md)

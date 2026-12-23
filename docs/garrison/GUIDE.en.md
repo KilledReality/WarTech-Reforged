@@ -102,4 +102,4 @@ Check ammunition compatibility in JEI. Survival weapons are crafted empty. The R
 
 Isolated Survival scenarios, saved-state recovery, worlds continued from the public dev148 and dev156 builds, two-client sessions and a dedicated server with a large modpack were tested. Long campaigns, heavy load with many players and migration of a user's 2.0.0 world remain untested. NPC work depends on loaded areas. Vehicles require a prepared route and storekeepers require a walkable path.
 
-[Changelog](CHANGELOG.en.md) · [Validation](VALIDATION.md) · [Русское руководство](GUIDE.ru.md)
+[Changelog](CHANGELOG.en.md) · [Русское руководство](GUIDE.ru.md)

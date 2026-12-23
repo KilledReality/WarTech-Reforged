@@ -85,7 +85,7 @@ and heavy load with many players have not been verified yet.
 - [Missiles, aviation, air defence, artillery and headquarters](docs/modular-warfare/GUIDE.en.md)
 - [Recipe catalogue (RU)](docs/recipes/CATALOG.ru.md)
 - [Changelog 2.1.0](docs/garrison/CHANGELOG.en.md) · [Changelog 2.0.0](docs/modular-warfare/CHANGELOG.en.md) · [All releases](https://github.com/KilledReality/WarTech-Reforged/releases)
-- [Validation](docs/garrison/VALIDATION.md) · [Credits and conditions](THIRD_PARTY_NOTICES.md) · [Audio credits](docs/garrison/AUDIO_CREDITS.txt)
+- [Credits and conditions](THIRD_PARTY_NOTICES.md) · [Audio credits](docs/garrison/AUDIO_CREDITS.txt)
 
 ---
 
@@ -165,7 +165,7 @@ and heavy load with many players have not been verified yet.
 - [Ракеты, авиация, ПВО, артиллерия и штаб](docs/modular-warfare/GUIDE.ru.md)
 - [Каталог рецептов](docs/recipes/CATALOG.ru.md)
 - [Изменения 2.1.0](docs/garrison/CHANGELOG.ru.md) · [Изменения 2.0.0](docs/modular-warfare/CHANGELOG.ru.md) · [Все релизы](https://github.com/KilledReality/WarTech-Reforged/releases)
-- [Проверки](docs/garrison/VALIDATION.md) · [Авторы и условия](THIRD_PARTY_NOTICES.md) · [Авторы звуков](docs/garrison/AUDIO_CREDITS.txt)
+- [Авторы и условия](THIRD_PARTY_NOTICES.md) · [Авторы звуков](docs/garrison/AUDIO_CREDITS.txt)
 
 ---
 

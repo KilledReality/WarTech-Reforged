@@ -51,9 +51,8 @@ comprehensive old-user-world migration remain unverified.
 - `WarTech-Reforged-1.12.2-NTM-CE-2.0.0.jar` — mod only; dependencies are external.
 - `WarTech-Reforged-2.0.0-Docs-RU-EN.zip` — full manual, changes, recipes and credits.
 - `SHA256SUMS.txt` — checksums / контрольные суммы.
-- Separate RU/EN changelogs and Discord announcement files.
+- Separate RU/EN changelogs.
 
 [Руководство RU](https://github.com/KilledReality/WarTech-Reforged/blob/v2.0.0/docs/modular-warfare/GUIDE.ru.md) ·
 [Manual EN](https://github.com/KilledReality/WarTech-Reforged/blob/v2.0.0/docs/modular-warfare/GUIDE.en.md) ·
-[Validation](https://github.com/KilledReality/WarTech-Reforged/blob/v2.0.0/docs/modular-warfare/VALIDATION.md) ·
 [Credits](https://github.com/KilledReality/WarTech-Reforged/blob/v2.0.0/THIRD_PARTY_NOTICES.md)

@@ -1079,4 +1079,3 @@ or absence of bugs. Unit, native, connected MP and visual acceptance have explic
 bounded coverage. Complete ore-to-equipment survival, a long campaign, full-modpack
 load and comprehensive migration of an old user world remain unverified.
 Yars, automatic delivery, full detailed cabins and polygonal areas are not claimed.
-[Validation scope](VALIDATION.md).

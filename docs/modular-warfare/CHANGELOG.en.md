@@ -101,4 +101,4 @@ Complete ore-to-equipment survival, a long MP campaign, full-modpack load and
 comprehensive migration of an old user world remain unverified. Back up worlds
 and use matching 2.0.0 on all clients and the server.
 
-[Detailed manual](GUIDE.en.md) · [Release validation](VALIDATION.md)
+[Detailed manual](GUIDE.en.md)

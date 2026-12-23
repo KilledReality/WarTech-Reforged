@@ -13,7 +13,6 @@ Open the JAR as a ZIP archive to read the bundled documents / Документы
 - [Manual EN](docs/modular-warfare/GUIDE.en.md)
 - [Ченджлог RU](docs/modular-warfare/CHANGELOG.ru.md)
 - [Changelog EN](docs/modular-warfare/CHANGELOG.en.md)
-- [Validation / Проверки](docs/modular-warfare/VALIDATION.md)
 - [Credits / Авторство](THIRD_PARTY_NOTICES.md)
 
 Industrial recipes are implemented. Long survival/MP campaigns and comprehensive
